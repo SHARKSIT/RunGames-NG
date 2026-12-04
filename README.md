@@ -3,6 +3,13 @@
 PS5 payload that combines **Kstuff-NG** and **ShadowMountPlus** in a single
 `RunGames-NG.elf` — **NoNotify build**.
 
+
+🎮 RunGames-NG.elf NoNotify
+│
+├── 🅺 Kstuff-NG
+│
+└── 🧙🏼‍♂️ ShadowMountPlus 
+
 The payload is rebuilt automatically from the two component forks every time
 they receive an update, and published as a GitHub Release that states exactly
 which versions and commits it contains.
