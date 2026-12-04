@@ -1,0 +1,9 @@
+
+# build products
+launcher/build/
+launcher/*.o
+launcher/*.elf
+dist/
+src/
+__pycache__/
+*.pyc
